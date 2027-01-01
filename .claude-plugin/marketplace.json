@@ -4,12 +4,17 @@
     "name": "Roberto",
     "email": "robertodgb@gmail.com"
   },
-  "description": "Roberto's Claude Code plugins: progress bars for the status line and subagents",
+  "description": "Roberto's Claude Code plugins: context, spend and rate-limit bars",
   "plugins": [
+    {
+      "name": "usage-bar",
+      "source": "./plugins/usage-bar",
+      "description": "Context, spend and rate-limit bar in the status line, and context bars on subagent rows"
+    },
     {
       "name": "progress-bar",
       "source": "./plugins/progress-bar",
-      "description": "Custom progress bars for the status line and subagents"
+      "description": "Deprecated: use usage-bar"
     }
   ]
 }
