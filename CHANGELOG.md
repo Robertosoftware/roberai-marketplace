@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Add the usage-bar mod.
+- Deprecate progress-bar (0.2.1) in favor of usage-bar.
+
 ## 0.2.0
 
 

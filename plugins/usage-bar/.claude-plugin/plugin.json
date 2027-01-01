@@ -1,0 +1,6 @@
+{
+  "name": "usage-bar",
+  "version": "0.1.0",
+  "description": "Context, spend and rate-limit bar in the status line, and context bars on subagent rows",
+  "types": "./types/index.d.ts"
+}
